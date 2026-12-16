@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Builds & caches
+dist/
+build/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Uploads & logs
+backend/uploads/*
+!backend/uploads/.gitkeep
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+.env.*
+!.env.example
